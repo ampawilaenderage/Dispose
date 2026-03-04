@@ -1,0 +1,14 @@
+C:\Users\IBBHome\source\repos\DisposeObj\bin\Debug\net8.0\DisposeObj.exe
+C:\Users\IBBHome\source\repos\DisposeObj\bin\Debug\net8.0\DisposeObj.deps.json
+C:\Users\IBBHome\source\repos\DisposeObj\bin\Debug\net8.0\DisposeObj.runtimeconfig.json
+C:\Users\IBBHome\source\repos\DisposeObj\bin\Debug\net8.0\DisposeObj.dll
+C:\Users\IBBHome\source\repos\DisposeObj\bin\Debug\net8.0\DisposeObj.pdb
+C:\Users\IBBHome\source\repos\DisposeObj\obj\Debug\net8.0\DisposeObj.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IBBHome\source\repos\DisposeObj\obj\Debug\net8.0\DisposeObj.AssemblyInfoInputs.cache
+C:\Users\IBBHome\source\repos\DisposeObj\obj\Debug\net8.0\DisposeObj.AssemblyInfo.cs
+C:\Users\IBBHome\source\repos\DisposeObj\obj\Debug\net8.0\DisposeObj.csproj.CoreCompileInputs.cache
+C:\Users\IBBHome\source\repos\DisposeObj\obj\Debug\net8.0\DisposeObj.dll
+C:\Users\IBBHome\source\repos\DisposeObj\obj\Debug\net8.0\refint\DisposeObj.dll
+C:\Users\IBBHome\source\repos\DisposeObj\obj\Debug\net8.0\DisposeObj.pdb
+C:\Users\IBBHome\source\repos\DisposeObj\obj\Debug\net8.0\DisposeObj.genruntimeconfig.cache
+C:\Users\IBBHome\source\repos\DisposeObj\obj\Debug\net8.0\ref\DisposeObj.dll
